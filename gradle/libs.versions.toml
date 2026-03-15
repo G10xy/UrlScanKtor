@@ -1,5 +1,5 @@
 [versions]
-kotlin = "2.2.21"
+kotlin = "2.3.10"
 androidGradlePlugin = "8.12.3"
 ktor = "3.3.2"
 coroutines = "1.10.2"
