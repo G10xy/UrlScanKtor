@@ -1,7 +1,7 @@
 [versions]
 kotlin = "2.2.21"
 androidGradlePlugin = "8.12.3"
-ktor = "3.3.2"
+ktor = "3.4.1"
 coroutines = "1.10.2"
 serialization = "1.7.3"
 datetime = "0.6.1"
