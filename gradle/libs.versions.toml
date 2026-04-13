@@ -1,6 +1,6 @@
 [versions]
 kotlin = "2.3.10"
-androidGradlePlugin = "8.12.3"
+androidGradlePlugin = "9.1.0"
 ktor = "3.4.1"
 coroutines = "1.10.2"
 serialization = "1.7.3"
